@@ -4,6 +4,8 @@ A full-stack Next.js 16 application tracking **Indian Specialised Investment Fun
 
 **Live Demo:** [sif-tracker-v2.vercel.app](https://sif-tracker-v2.vercel.app)
 
+![SIF Tracker v2 Live Preview](./docs/preview.png)
+
 > Supersedes the archived `sif-tracker` (v1) repository.
 
 ## Key Features
